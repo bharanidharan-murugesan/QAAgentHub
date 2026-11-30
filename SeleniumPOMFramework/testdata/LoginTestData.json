@@ -1,0 +1,44 @@
+[
+  {
+    "caseId": "invalid-username-valid-password",
+    "username": "${SF_INVALID_USERNAME}",
+    "password": "${SF_VALID_PASSWORD}",
+    "scenario": "AUTHENTICATION_ERROR"
+  },
+  {
+    "caseId": "valid-username-invalid-password",
+    "username": "${SF_VALID_USERNAME}",
+    "password": "${SF_INVALID_PASSWORD}",
+    "scenario": "AUTHENTICATION_ERROR"
+  },
+  {
+    "caseId": "invalid-username-invalid-password",
+    "username": "${SF_INVALID_USERNAME}",
+    "password": "${SF_INVALID_PASSWORD}",
+    "scenario": "AUTHENTICATION_ERROR"
+  },
+  {
+    "caseId": "empty-username",
+    "username": "",
+    "password": "${SF_VALID_PASSWORD}",
+    "scenario": "AUTHENTICATION_ERROR"
+  },
+  {
+    "caseId": "empty-password",
+    "username": "${SF_VALID_USERNAME}",
+    "password": "",
+    "scenario": "AUTHENTICATION_ERROR"
+  },
+  {
+    "caseId": "both-fields-empty",
+    "username": "",
+    "password": "",
+    "scenario": "AUTHENTICATION_ERROR"
+  },
+  {
+    "caseId": "invalid-email-format",
+    "username": "not-an-email",
+    "password": "",
+    "scenario": "EMAIL_FORMAT_VALIDATION"
+  }
+]

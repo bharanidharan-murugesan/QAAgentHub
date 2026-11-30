@@ -1,0 +1,10 @@
+target/
+allure-results/
+allure-report/
+logs/*.log
+logs/archive/
+*.iml
+.idea/
+.vscode/
+config/config.local.properties
+screenshots/
