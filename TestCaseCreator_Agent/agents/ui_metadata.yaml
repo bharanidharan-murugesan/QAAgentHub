@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Test Case Generator"
+  short_description: "Build AI agent QA workbooks with an execution dashboard"
+  brand_color: "#17365D"
